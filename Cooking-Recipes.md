@@ -34,3 +34,6 @@ Understanding these helps you balance how long a recipe "feels" to the player:
 1. **Start Animation (37 ticks)**: **Bogre** takes out his spoon and places it in the cauldron.
 2. **Cooking Loop (JSON `time_ticks`)**: This is the main phase where **Bogre** stirs the spoon in the cauldron. You control this duration in your **JSON** file.
 3. **End Animation (20 ticks)**: **Bogre** finishes cooking and takes out the `result` item from the cauldron.
+
+**Total interaction time** = `37 (Start Animation)` + `Your JSON Time` + `20 (End Animation)`.
+> Example: If you set `time_ticks` to 100, the **Bogre** will be busy for a total of 157 ticks (almost 7.8 seconds).
