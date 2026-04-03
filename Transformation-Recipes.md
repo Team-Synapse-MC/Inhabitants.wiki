@@ -30,7 +30,7 @@ When a **Bogre** starts a transformation, he stands over the item, sets it down,
 2. **Transformation Loop (10 ticks per hit)**: This is the main phase where **Bogre** strikes the item on the ground with his **Hammer**. The total time depends on your `"hammer_hits"` value.
 
 **Total interaction time** = `15 (Start Animation)` + (`Your hammer_hits` * `10`).
-> Example: If you set `hammer_hits` to 7, **Bogre** will be busy for a total of 85 ticks (almost 4.2 seconds).
+* **Example**: If you set `hammer_hits` to 7, **Bogre** will be busy for a total of 85 ticks (almost 4.2 seconds).
 
 ---
 > Make sure your item **ID**s are correct, or **Bogre** will ignore the items you drop!
