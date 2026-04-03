@@ -29,4 +29,8 @@ Here is the basic structure you need to follow:
 
 ## Animation & Timing
 When a **Bogre** starts cooking, it goes through three distinct animation phases.
-Understanding these helps you balance how long a recipe "feels" to the player
+Understanding these helps you balance how long a recipe "feels" to the player:
+
+1. **Start Animation (37 ticks)**: **Bogre** takes out his spoon and places it in the cauldron.
+2. **Cooking Loop (JSON `time_ticks`)**: This is the main phase where **Bogre** stirs the spoon in the cauldron. You control this duration in your **JSON** file.
+3. **End Animation (20 ticks)**: **Bogre** finishes cooking and takes out the `result` item from the cauldron.
