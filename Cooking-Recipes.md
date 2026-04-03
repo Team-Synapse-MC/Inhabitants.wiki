@@ -18,5 +18,6 @@ Here is the basic structure you need to follow:
   "time_ticks": 40
 }
 ```
-## Breakdown
+## Breakdown of Fields
 - **type**: This must always be `"cooking"` so the game knows it belongs to the cauldron system.
+- **ingredients**: A list of **1 to 4 items**. You can use specific item **ID**s (like `minecraft:apple`) or tags (like `#inhabitants:cauldron_fish`).
