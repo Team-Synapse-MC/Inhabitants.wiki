@@ -18,9 +18,15 @@ Here is the basic structure you need to follow:
   "time_ticks": 40
 }
 ```
+
 ## Breakdown of Fields
 - **type**: This must always be `"cooking"` so the game knows it belongs to the cauldron system.
 - **ingredients**: A list of **1 to 4 items**. You can use specific item **ID**s (like `minecraft:apple`) or tags (like `#inhabitants:cauldron_fish`).
 - **container**: This is the item required in the **5th slot** (the container slot) to "scoop" the result out. Usually a `minecraft:bowl`.
 - **result**: The item ID of what the Bogre will produce once the timer finishes.
 - **time_ticks**: How long does Bogre need to stir the pot (20 ticks = 1 second).
+> The order of ingredients does not matter & number of ingredients should be between 1-4.
+
+## Animation & Timing
+When a **Bogre** starts cooking, it goes through three distinct animation phases.
+Understanding these helps you balance how long a recipe "feels" to the player
