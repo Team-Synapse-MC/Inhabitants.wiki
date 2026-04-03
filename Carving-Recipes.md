@@ -33,7 +33,7 @@ When a **Bogre** starts carving, it uses its **Hammer** to strike the blocks. He
 
 **Total interaction time** = `15 (Start Animation)` + (`Your hammer_hits` * `10` Ticks).
 
-* **Example**: If you set `hammer_hits` to 7, **Bogre** will be busy for a total of 85 ticks (almost 4.2 seconds).*
+* **Example**: If you set `hammer_hits` to 7, **Bogre** will be busy for a total of 85 ticks (almost 4.2 seconds).
 
 ---
 > Make sure your block **ID**s are correct, or **Bogre** will never find anything to carve!
