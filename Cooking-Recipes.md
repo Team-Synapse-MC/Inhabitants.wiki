@@ -15,6 +15,8 @@ Here is the basic structure you need to follow:
   ],
   "container": "minecraft:bowl",
   "result": "minecraft:apple_pie",
-  "time_ticks": 100
+  "time_ticks": 40
 }
 ```
+## Breakdown
+- **type**: This must always be `"cooking"` so the game knows it belongs to the cauldron system.
