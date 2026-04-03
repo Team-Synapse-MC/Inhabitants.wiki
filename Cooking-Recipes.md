@@ -14,7 +14,7 @@ Here is the basic structure you need to follow:
     "minecraft:wheat"
   ],
   "container": "minecraft:bowl",
-  "result": "minecraft:apple_pie",
+  "result": "mod_id:apple_pie",
   "time_ticks": 40
 }
 ```
