@@ -37,3 +37,9 @@ Understanding these helps you balance how long a recipe "feels" to the player:
 
 **Total interaction time** = `37 (Start Animation)` + `Your JSON Time` + `20 (End Animation)`.
 > Example: If you set `time_ticks` to 100, the **Bogre** will be busy for a total of 157 ticks (almost 7.8 seconds).
+
+## Technical Notes
+- **Tag Support**: You can group multiple items together using tags in your `data/inhabitants/tags/items/` folder.
+- **Container Replacement**: The container item is consumed and replaced by the result item once the process is complete.
+
+> Make sure your item **ID**s are spelled correctly.
