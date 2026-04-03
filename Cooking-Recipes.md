@@ -3,7 +3,7 @@
 ## JSON Format
 All cooking recipes must be placed in `data/inhabitants/bogre_recipes/`.
 
-Here is the basic structure you need to follo:
+Here is the basic structure you need to follow:
 ```json
 {
   "type": "cooking",
@@ -17,5 +17,4 @@ Here is the basic structure you need to follo:
   "result": "minecraft:apple_pie",
   "time_ticks": 100
 }
-```
 ```
