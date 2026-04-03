@@ -12,8 +12,8 @@
 ## Recipe System
 The mod features three types of recipes processed by Bogres:
 
-- **[Cooking Recipes](./CookingRecipes)**: Food preparation using cauldrons.
-- **[Carving Recipes](./CarvingRecipes)**: Block transformation using hammer.
-- **[Transformation Recipes](./TransformationRecipes)**: Converting items to other items using Hammer.
+- **[Cooking Recipes](./Cooking-Recipes)**: Food preparation using cauldrons.
+- **[Carving Recipes](./Carving-Recipes)**: Block transformation using hammer.
+- **[Transformation Recipes](./Transformation-Recipes)**: Converting items to other items using Hammer.
 
 > Each recipe type has its own mechanics and requirements, detailed in the linked pages above.
