@@ -1,1 +1,1 @@
-
+**Cooking Recipes** are custom **JSON** files that tell Bogres how to interact with Cauldrons to create new food or items.
